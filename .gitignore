@@ -1,0 +1,7 @@
+# Keep local demo page out of the repo
+index.html
+
+# OS/editor noise
+.DS_Store
+*.log
+node_modules/
