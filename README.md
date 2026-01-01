@@ -14,18 +14,6 @@ Use one of the following `<script>` tags (only one at a time):
 <script src="https://cdn.jsdelivr.net/gh/ramyibrahim-eg/TinyMCE-v7.9/tinymce/tinymce.min.js"></script>
 ```
 
-- raw.githubusercontent.com (direct raw from GitHub)
-
-```html
-<script src="https://raw.githubusercontent.com/ramyibrahim-eg/TinyMCE-v7.9/main/tinymce/tinymce.min.js"></script>
-```
-
-- rawcdn.githack.com (CDN layer over raw GitHub)
-
-```html
-<script src="https://rawcdn.githack.com/ramyibrahim-eg/TinyMCE-v7.9/main/tinymce/tinymce.min.js"></script>
-```
-
 > Tip: Keep the directory structure when pushing to GitHub so these paths stay valid.
 
 ## Plugin quick reference
